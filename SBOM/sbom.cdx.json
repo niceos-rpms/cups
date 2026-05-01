@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:2.4.11-1"
+          "value": "1:2.4.19-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "917a8a586aa2bbad51f014df321f7202127b108b1541593b1bbb54ec909ce881"
+          "value": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "7be4b7d4f1bf5581cd57c70d925a53b320e26a552b5043ec7014f7aff2f28c4b"
+          "value": "4c407e653509829c41b3d3b5c39359f56b8df92b1cdbb590bf49d4ccdafd47f4"
         }
       ],
-      "purl": "pkg:rpm/cups@2.4.11-1?epoch=1",
+      "purl": "pkg:rpm/cups@2.4.19-1?epoch=1",
       "type": "library",
-      "version": "2.4.11-1"
+      "version": "2.4.19-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9a88fe1da3a29a917c3fc67ce6eb3178399d68e1a548c6d86c70d9b13651fd71"
+          "content": "820984b12a67f98705785aae2dd1347fe0ac097828001d4583ff64574aed6389"
         }
       ],
-      "name": "cups-2.4.11-source.tar.gz",
+      "name": "cups-2.4.19-source.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/OpenPrinting/cups/releases/download/v2.4.11/cups-2.4.11-source.tar.gz"
+          "value": "https://github.com/OpenPrinting/cups/releases/download/v2.4.19/cups-2.4.19-source.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "cups-2.4.11-source.tar.gz"
+          "value": "cups-2.4.19-source.tar.gz"
         }
       ],
       "type": "file"
@@ -85,7 +85,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cupsprinter.png"
+          "value": "cupsprinter.png"
         },
         {
           "name": "niceos:pool_path",
@@ -113,7 +113,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/macros.cups"
+          "value": "macros.cups"
         },
         {
           "name": "niceos:pool_path",
@@ -141,7 +141,7 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/upgrade_get_document.py.in"
+          "value": "upgrade_get_document.py.in"
         },
         {
           "name": "niceos:pool_path",
@@ -513,230 +513,6 @@
         }
       ],
       "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "ed2ead59da3323b9cb22808e868d5f5dd3d5ac06c4f049474c367ece0172efcd"
-        }
-      ],
-      "name": "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "13"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "0d524ace5071dc256214cec90fedad38ab719cec4943757f3f444bad4751241e"
-        }
-      ],
-      "name": "cups-lspp.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "100"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-lspp.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "cups-lspp.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "64a5d700ae0b0690d88faee0212e22205cc773e772dd27cfab49ad2844e34e6a"
-        }
-      ],
-      "name": "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1000"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "0d64e2e105ed1bc9e714e05fded61d5d6f148df3763312cdfdd475dc86b26ce0"
-        }
-      ],
-      "name": "0001-Fix-Coverity-discovered-issues.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1001"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-Coverity-discovered-issues.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-Fix-Coverity-discovered-issues.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "a2a383f472a9325392831da1f2823ff928f1069e29eb651c1383c5dcc9470284"
-        }
-      ],
-      "name": "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1002"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "33a47386bcf38f390f4bc99c703c40135097f59682ab9016877b42007ddc6915"
-        }
-      ],
-      "name": "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1003"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "6ba2f5a3d45c8f1ef04a2663b2d313352a716e9043b477d92182be62cf6647b1"
-        }
-      ],
-      "name": "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1004"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "eaebc86ed02346dc71436310663e854364c892eea17c06e3a1469f872344bc24"
-        }
-      ],
-      "name": "0001-Add-NoSystem-SSLOptions-value.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "1005"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Add-NoSystem-SSLOptions-value.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "0001-Add-NoSystem-SSLOptions-value.patch"
-        }
-      ],
-      "type": "file"
     }
   ],
   "metadata": {
@@ -762,20 +538,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:2.4.11-1"
+          "value": "1:2.4.19-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "917a8a586aa2bbad51f014df321f7202127b108b1541593b1bbb54ec909ce881"
+          "value": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "7be4b7d4f1bf5581cd57c70d925a53b320e26a552b5043ec7014f7aff2f28c4b"
+          "value": "4c407e653509829c41b3d3b5c39359f56b8df92b1cdbb590bf49d4ccdafd47f4"
         }
       ],
-      "purl": "pkg:rpm/cups@2.4.11-1?epoch=1",
+      "purl": "pkg:rpm/cups@2.4.19-1?epoch=1",
       "type": "library",
-      "version": "2.4.11-1"
+      "version": "2.4.19-1"
     },
     "tools": [
       {

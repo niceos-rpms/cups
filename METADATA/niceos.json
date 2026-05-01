@@ -46,11 +46,11 @@
       "acl",
       "authselect-libs",
       "avahi",
-      "cups(x86-64) = 1:2.4.11-1",
-      "cups-client(x86-64) = 1:2.4.11-1",
-      "cups-filesystem = 1:2.4.11-1",
+      "cups(x86-64) = 1:2.4.19-1",
+      "cups-client(x86-64) = 1:2.4.19-1",
+      "cups-filesystem = 1:2.4.19-1",
       "cups-filters",
-      "cups-libs(x86-64) = 1:2.4.11-1",
+      "cups-libs(x86-64) = 1:2.4.19-1",
       "dbus",
       "gnutls-devel",
       "krb5-devel",
@@ -64,7 +64,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/cups@2.4.11-1?epoch=1"
+    "purl_rpm": "pkg:rpm/cups@2.4.19-1?epoch=1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -74,13 +74,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 9,
+    "spec_changed": true
   },
-  "lock_sha256": "7be4b7d4f1bf5581cd57c70d925a53b320e26a552b5043ec7014f7aff2f28c4b",
+  "lock_sha256": "4c407e653509829c41b3d3b5c39359f56b8df92b1cdbb590bf49d4ccdafd47f4",
   "metadata_format": 2,
   "package_dir": "cups",
   "package_dir_policy": "spec-basename",
@@ -102,16 +102,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "cups-2.4.11-source.tar.gz",
-        "gost12": "818a4e2f2aba44050b678796167db6a6a89de8ca5f308d0595b0c4b1aab42a50",
+        "dst_name": "cups-2.4.19-source.tar.gz",
+        "gost12": "049aae7808ef062f7c2750c2686e3ac94c54eb0a352e1ccd8076ef2dd14ed4f1",
         "index": 0,
         "kind": "Source",
-        "pool_path": "cups-2.4.11-source.tar.gz",
-        "remote_url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.11/cups-2.4.11-source.tar.gz",
-        "sha256": "9a88fe1da3a29a917c3fc67ce6eb3178399d68e1a548c6d86c70d9b13651fd71",
-        "size": 8147763,
-        "token": "https://github.com/OpenPrinting/cups/releases/download/v2.4.11/cups-2.4.11-source.tar.gz",
-        "wanted": "cups-2.4.11-source.tar.gz"
+        "pool_path": "cups-2.4.19-source.tar.gz",
+        "remote_url": "https://github.com/OpenPrinting/cups/releases/download/v2.4.19/cups-2.4.19-source.tar.gz",
+        "sha256": "820984b12a67f98705785aae2dd1347fe0ac097828001d4583ff64574aed6389",
+        "size": 7950335,
+        "token": "https://github.com/OpenPrinting/cups/releases/download/v2.4.19/cups-2.4.19-source.tar.gz",
+        "wanted": "cups-2.4.19-source.tar.gz"
       },
       {
         "dst_name": "cupsprinter.png",
@@ -119,10 +119,10 @@
         "index": 1,
         "kind": "Source",
         "pool_path": "cupsprinter.png",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cupsprinter.png",
+        "remote_url": null,
         "sha256": "ba76c5b1606e4008ff78a82edf30f88a0fffea7b6b78110095ee70c8ca2b9c9d",
         "size": 2129,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cupsprinter.png",
+        "token": "cupsprinter.png",
         "wanted": "cupsprinter.png"
       },
       {
@@ -131,10 +131,10 @@
         "index": 2,
         "kind": "Source",
         "pool_path": "macros.cups",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/macros.cups",
+        "remote_url": null,
         "sha256": "bfcdd146d999515b9e52d1c6503921eda0cde1e7af6e075ef67873582f168cb2",
         "size": 211,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/macros.cups",
+        "token": "macros.cups",
         "wanted": "macros.cups"
       },
       {
@@ -143,10 +143,10 @@
         "index": 3,
         "kind": "Source",
         "pool_path": "upgrade_get_document.py.in",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/upgrade_get_document.py.in",
+        "remote_url": null,
         "sha256": "9d885ed4947236748ce3c51eab9a9b1ce0639704ed35b2e8452bcb41c72cfb1b",
         "size": 4673,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/upgrade_get_document.py.in",
+        "token": "upgrade_get_document.py.in",
         "wanted": "upgrade_get_document.py.in"
       },
       {
@@ -304,120 +304,24 @@
         "size": 468,
         "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-dymo-deviceid.patch",
         "wanted": "cups-dymo-deviceid.patch"
-      },
-      {
-        "dst_name": "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-        "gost12": "8260cac26aa253e3ae700cfc77decb25b7960c3bda4b099912bc71cc183eb73e",
-        "index": 13,
-        "kind": "Patch",
-        "pool_path": "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-        "sha256": "ed2ead59da3323b9cb22808e868d5f5dd3d5ac06c4f049474c367ece0172efcd",
-        "size": 2652,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-        "wanted": "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch"
-      },
-      {
-        "dst_name": "cups-lspp.patch",
-        "gost12": "2367cd45005d8cc8b5240de83b998fa157c4229ef12a1396226bae5d701d2b94",
-        "index": 100,
-        "kind": "Patch",
-        "pool_path": "cups-lspp.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-lspp.patch",
-        "sha256": "0d524ace5071dc256214cec90fedad38ab719cec4943757f3f444bad4751241e",
-        "size": 63560,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-lspp.patch",
-        "wanted": "cups-lspp.patch"
-      },
-      {
-        "dst_name": "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-        "gost12": "e77531ccee23f13e418ed65523423231e81ebaec395915245c43e892bbac30d2",
-        "index": 1000,
-        "kind": "Patch",
-        "pool_path": "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-        "sha256": "64a5d700ae0b0690d88faee0212e22205cc773e772dd27cfab49ad2844e34e6a",
-        "size": 1739,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-        "wanted": "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch"
-      },
-      {
-        "dst_name": "0001-Fix-Coverity-discovered-issues.patch",
-        "gost12": "910c7fdb626ba4c5569f8e6f0398db79a36c60db08e0bf74fa3c896ecdf00e47",
-        "index": 1001,
-        "kind": "Patch",
-        "pool_path": "0001-Fix-Coverity-discovered-issues.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-Coverity-discovered-issues.patch",
-        "sha256": "0d64e2e105ed1bc9e714e05fded61d5d6f148df3763312cdfdd475dc86b26ce0",
-        "size": 865,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-Coverity-discovered-issues.patch",
-        "wanted": "0001-Fix-Coverity-discovered-issues.patch"
-      },
-      {
-        "dst_name": "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-        "gost12": "5013b2f03a84ac9ae4dc54dd405c63611ae46506c74c426a0af9d63f57ab8f02",
-        "index": 1002,
-        "kind": "Patch",
-        "pool_path": "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-        "sha256": "a2a383f472a9325392831da1f2823ff928f1069e29eb651c1383c5dcc9470284",
-        "size": 606,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-        "wanted": "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch"
-      },
-      {
-        "dst_name": "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-        "gost12": "796e7f6bffcbe2b4ba8c504bea9387efa7ebc1a884263b77955554e544c2137b",
-        "index": 1003,
-        "kind": "Patch",
-        "pool_path": "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-        "sha256": "33a47386bcf38f390f4bc99c703c40135097f59682ab9016877b42007ddc6915",
-        "size": 3248,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-        "wanted": "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch"
-      },
-      {
-        "dst_name": "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-        "gost12": "0e90727666f46e6f3addf926c41f8fc3deb10583101000dc7d1ab14f6d642b2a",
-        "index": 1004,
-        "kind": "Patch",
-        "pool_path": "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-        "sha256": "6ba2f5a3d45c8f1ef04a2663b2d313352a716e9043b477d92182be62cf6647b1",
-        "size": 1445,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-        "wanted": "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch"
-      },
-      {
-        "dst_name": "0001-Add-NoSystem-SSLOptions-value.patch",
-        "gost12": "dd91edf01148ac9fe438f2da57def26208e9096547841c5b064836124dbbdf3c",
-        "index": 1005,
-        "kind": "Patch",
-        "pool_path": "0001-Add-NoSystem-SSLOptions-value.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Add-NoSystem-SSLOptions-value.patch",
-        "sha256": "eaebc86ed02346dc71436310663e854364c892eea17c06e3a1469f872344bc24",
-        "size": 10544,
-        "token": "https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Add-NoSystem-SSLOptions-value.patch",
-        "wanted": "0001-Add-NoSystem-SSLOptions-value.patch"
       }
     ],
-    "patches_total": 20,
+    "patches_total": 12,
     "sources_total": 5,
-    "total": 25
+    "total": 17
   },
   "spec": {
     "epoch": "1",
-    "evr": "1:2.4.11-1",
-    "gost12": "17757364774251b8b85fcc640807224718af63b4474742dde91ec64353dc758d",
+    "evr": "1:2.4.19-1",
+    "gost12": "4351d1b4df6003c94dc256162773e839cc84f70bccdad093bcaeac788c863cf0",
     "license": "Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause",
     "name_tag": "cups",
-    "preprocessed_sha256": "40d0ebcd4ae1b6519852b78a51983d71fb6dddb4c0c7389d2e68a3a5b424e2af",
+    "preprocessed_sha256": "4b2af842ffd3f1791caa9eb5403702bde4b79eb4f74ad24411a243a7cbd57d4a",
     "release": "1",
-    "sha256": "917a8a586aa2bbad51f014df321f7202127b108b1541593b1bbb54ec909ce881",
+    "sha256": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8",
     "summary": "CUPS printing system",
     "url": "https://openprinting.github.io/cups/",
-    "version": "2.4.11"
+    "version": "2.4.19"
   },
   "upstream_hints": {
     "github": [

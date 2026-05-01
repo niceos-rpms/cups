@@ -1,0 +1,8 @@
+dd91edf01148ac9fe438f2da57def26208e9096547841c5b064836124dbbdf3c  0001-Add-NoSystem-SSLOptions-value.patch
+910c7fdb626ba4c5569f8e6f0398db79a36c60db08e0bf74fa3c896ecdf00e47  0001-Fix-Coverity-discovered-issues.patch
+5013b2f03a84ac9ae4dc54dd405c63611ae46506c74c426a0af9d63f57ab8f02  0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch
+8260cac26aa253e3ae700cfc77decb25b7960c3bda4b099912bc71cc183eb73e  0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch
+e77531ccee23f13e418ed65523423231e81ebaec395915245c43e892bbac30d2  0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch
+796e7f6bffcbe2b4ba8c504bea9387efa7ebc1a884263b77955554e544c2137b  0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch
+0e90727666f46e6f3addf926c41f8fc3deb10583101000dc7d1ab14f6d642b2a  0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch
+2367cd45005d8cc8b5240de83b998fa157c4229ef12a1396226bae5d701d2b94  cups-lspp.patch
