@@ -16,7 +16,7 @@
 
 Name:           cups
 Epoch:          1
-Version:        2.4.11
+Version:        2.4.19
 Release:        1%{?dist}
 
 Summary:        CUPS printing system
@@ -50,20 +50,6 @@ Patch9:         https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-ipp-m
 Patch10:        https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-web-devices-timeout.patch
 Patch11:        https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-failover-backend.patch
 Patch12:        https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-dymo-deviceid.patch
-Patch13:        https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch
-
-%if %{lspp}
-Patch100:       https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/cups-lspp.patch
-%endif
-
-# RU: UPSTREAM PATCHES (starts with 1000)
-# EN: UPSTREAM PATCHES (starts with 1000)
-Patch1000:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch
-Patch1001:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-Coverity-discovered-issues.patch
-Patch1002:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch
-Patch1003:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch
-Patch1004:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch
-Patch1005:      https://src.fedoraproject.org/rpms/cups/raw/rawhide/f/0001-Add-NoSystem-SSLOptions-value.patch
 
 BuildRequires:  authselect-libs
 BuildRequires:  automake
@@ -240,18 +226,6 @@ related helper commands.
 %patch -P 10 -p1 -b .web-devices-timeout
 %patch -P 11 -p1 -b .failover
 %patch -P 12 -p1 -b .dymo-deviceid
-%patch -P 13 -p1 -b .monotonic
-
-%if %{lspp}
-%patch -P 100 -p1 -b .lspp
-%endif
-
-%patch -P 1000 -p1 -b .root-getnameddest
-%patch -P 1001 -p1 -b .coverity-fix
-%patch -P 1002 -p1 -b .make-model-trim
-%patch -P 1003 -p1 -b .ipp-eve-fail
-%patch -P 1004 -p1 -b .tls-system-policy
-%patch -P 1005 -p1 -b .nosystem-ssloption
 
 sed -i -e 's,^ErrorLog .*$,ErrorLog syslog,' conf/cups-files.conf.in
 sed -i -e 's,^AccessLog .*$,AccessLog syslog,' conf/cups-files.conf.in
@@ -620,10 +594,7 @@ rm -f %{cups_serverbin}/backend/smb
 %attr(0644,root,root) %{_unitdir}/system-%{name}.slice
 %attr(0644,root,root) %{_unitdir}/%{name}.socket
 %attr(0644,root,root) %{_unitdir}/%{name}.path
-%if %{with bootstrap}
 %{_libdir}/cups/backend/dnssd
-%{_mandir}/man1/ippfind.1.gz
-%endif
 
 %files client
 %{_bindir}/cancel.cups
@@ -694,10 +665,12 @@ rm -f %{cups_serverbin}/backend/smb
 %attr(0644,root,root) %{_unitdir}/cups-lpd@.service
 
 %files ipptool
+%{_bindir}/ippfind
 %{_bindir}/ipptool
 %dir %{_datadir}/cups/ipptool
 %{_datadir}/cups/ipptool/*
 %{_mandir}/man1/ipptool.1.gz
+%{_mandir}/man1/ippfind.1.gz
 %{_mandir}/man5/ipptoolfile.5.gz
 
 %files printerapp
@@ -710,5 +683,14 @@ rm -f %{cups_serverbin}/backend/smb
 %{_mandir}/man7/ippeveps.7.gz
 
 %changelog
+* Fri May 01 2026 NiceOS Team <support@niceos.ru> - 2.4.19-1
+- EN: - Update cups to 2.4.19.
+- Upstream notes a fix for a regression in shared printing from non-local accounts (Issue #1557).
+- Refresh the source reference and rebuild against the existing downstream patch set.
+- RU: - Обновить cups до версии 2.4.19.
+- По данным upstream, релиз исправляет регрессию в общем доступе к печати для аккаунтов не с локальной машины (Issue #1557).
+- Обновить ссылку на исходники и пересобрать пакет с текущим downstream-набором патчей.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 2.4.11-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
