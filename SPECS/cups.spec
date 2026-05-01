@@ -16,7 +16,7 @@
 
 Name:           cups
 Epoch:          1
-Version:        2.4.11
+Version:        2.4.19
 Release:        1%{?dist}
 
 Summary:        CUPS printing system
@@ -710,5 +710,14 @@ rm -f %{cups_serverbin}/backend/smb
 %{_mandir}/man7/ippeveps.7.gz
 
 %changelog
+* Fri May 01 2026 NiceOS Team <support@niceos.ru> - 2.4.19-1
+- EN: - Update cups to 2.4.19.
+- Upstream notes a fix for a regression in shared printing from non-local accounts (Issue #1557).
+- Refresh the source reference and rebuild against the existing downstream patch set.
+- RU: - Обновить cups до версии 2.4.19.
+- По данным upstream, релиз исправляет регрессию в общем доступе к печати для аккаунтов не с локальной машины (Issue #1557).
+- Обновить ссылку на исходники и пересобрать пакет с текущим downstream-набором патчей.
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 2.4.11-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
