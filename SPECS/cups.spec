@@ -594,10 +594,7 @@ rm -f %{cups_serverbin}/backend/smb
 %attr(0644,root,root) %{_unitdir}/system-%{name}.slice
 %attr(0644,root,root) %{_unitdir}/%{name}.socket
 %attr(0644,root,root) %{_unitdir}/%{name}.path
-%if %{with bootstrap}
 %{_libdir}/cups/backend/dnssd
-%{_mandir}/man1/ippfind.1.gz
-%endif
 
 %files client
 %{_bindir}/cancel.cups
@@ -668,10 +665,12 @@ rm -f %{cups_serverbin}/backend/smb
 %attr(0644,root,root) %{_unitdir}/cups-lpd@.service
 
 %files ipptool
+%{_bindir}/ippfind
 %{_bindir}/ipptool
 %dir %{_datadir}/cups/ipptool
 %{_datadir}/cups/ipptool/*
 %{_mandir}/man1/ipptool.1.gz
+%{_mandir}/man1/ippfind.1.gz
 %{_mandir}/man5/ipptoolfile.5.gz
 
 %files printerapp
