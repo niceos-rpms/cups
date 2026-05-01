@@ -2,11 +2,6 @@
   "actions": [
     "source_added:cups-2.4.19-source.tar.gz",
     "orphans_kept:8",
-    "sources_sha256_written",
-    "sources_extra_sha256_written",
-    "sources_gost_written",
-    "sources_extra_gost_written",
-    "lock_written",
     "metadata_written"
   ],
   "diff": {
@@ -18,9 +13,9 @@
         "old": "1"
       },
       "evr": {
-        "changed": true,
+        "changed": false,
         "new": "1:2.4.19-1",
-        "old": "1:2.4.11-1"
+        "old": "1:2.4.19-1"
       },
       "name": {
         "changed": false,
@@ -33,31 +28,20 @@
         "old": "1"
       },
       "version": {
-        "changed": true,
+        "changed": false,
         "new": "2.4.19",
-        "old": "2.4.11"
+        "old": "2.4.19"
       }
     },
     "sources": {
-      "added": [
-        "cups-2.4.19-source.tar.gz"
-      ],
+      "added": [],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 17,
-      "old_total": 25,
-      "removed": [
-        "0001-Add-NoSystem-SSLOptions-value.patch",
-        "0001-Fix-Coverity-discovered-issues.patch",
-        "0001-Fix-make-and-model-whitespace-trimming-Issue-1096.patch",
-        "0001-Use-monotonic-time-clock_gettime-for-cups_enum_dests.patch",
-        "0001-dest.c-Don-t-look-for-user-config-in-cupsGetNamedDes.patch",
-        "0001-scheduler-Clean-up-failed-IPP-Everywhere-permanent-q.patch",
-        "0001-tls-gnutls.c-Use-system-crypto-policy-if-available.patch",
-        "cups-2.4.11-source.tar.gz",
-        "cups-lspp.patch"
-      ],
+      "old_total": 17,
+      "removed": [],
       "unchanged": [
+        "cups-2.4.19-source.tar.gz",
         "cups-banners.patch",
         "cups-direct-usb.patch",
         "cups-driverd-timeout.patch",
@@ -78,11 +62,11 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": true,
+      "changed_vs_lock": false,
       "dst_sha256": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8",
       "exists_in_core": true,
       "new_sha256": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8",
-      "old_lock_sha256": "917a8a586aa2bbad51f014df321f7202127b108b1541593b1bbb54ec909ce881"
+      "old_lock_sha256": "975a5854304a5eee96515d60d322c17e77d083b50bf06c00e5add245b8f9b2e8"
     },
     "spec_file": "cups.spec",
     "status": "existing"
@@ -95,5 +79,5 @@
   },
   "mode": "update",
   "package": "cups",
-  "run_id": "20260501T160321Z"
+  "run_id": "20260501T160340Z"
 }
